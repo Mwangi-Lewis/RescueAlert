@@ -1,0 +1,20 @@
+// src/theme/colors.ts
+export const Colors = {
+  primary: '#2B3FDE',
+  primaryDark: '#1E2FA8',
+  primaryLight: '#EEF0FF',
+  danger: '#D92B2B',
+  dangerDark: '#B01E1E',
+  white: '#FFFFFF',
+  black: '#0D0D0D',
+  gray100: '#F4F5F9',
+  gray200: '#E8EAF0',
+  gray400: '#A0A4B8',
+  gray600: '#6B6F85',
+  gray800: '#2E3047',
+  green: '#22C55E',
+  background: '#F0F2F8',
+  card: '#FFFFFF',
+  text: '#1A1D2E',
+  textSecondary: '#6B6F85',
+};
